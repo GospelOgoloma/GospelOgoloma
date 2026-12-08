@@ -55,3 +55,7 @@ Penetration Testing | Red Teaming | Active Directory Security | Security Automat
 ### Portfolio Development
 
 I am progressively building practical projects to demonstrate my understanding of offensive security, security testing and automation.
+
+### Git Practice
+
+This section was added while working on a separate Git branch to practise version control and branch management.
