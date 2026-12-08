@@ -51,3 +51,7 @@ Penetration Testing | Red Teaming | Active Directory Security | Security Automat
 ---
 
 *All security testing and practical exercises are conducted within authorised environments.*
+
+### Portfolio Development
+
+I am progressively building practical projects to demonstrate my understanding of offensive security, security testing and automation.
